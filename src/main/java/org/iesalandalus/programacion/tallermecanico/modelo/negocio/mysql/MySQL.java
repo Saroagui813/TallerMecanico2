@@ -7,7 +7,7 @@ import java.sql.SQLException;
 public class MySQL {
 
     private static final String HOST = "";
-    private static final String ESQUEMA = "tallerMecanico";
+    private static final String BBDD = "tallerMecanico";
     private static final String USUARIO = "root";
     private static final String CONTRASENA = "root";
 
@@ -22,7 +22,7 @@ public class MySQL {
             return conexion;
         }
         try {
-            conexion = DriverManager.getConnection("jdbc:mysql://" + HOST + "/" + ESQUEMA, USUARIO, CONTRASENA);
+            conexion = DriverManager.getConnection("jdbc:mysql://" + HOST + "/" + BBDD, USUARIO, CONTRASENA);
             System.out.println("Conexión a MySQL realizada correctamente.");
         } catch (SQLException ex) {
             System.out.println("ERROR MySQL: " + ex);
